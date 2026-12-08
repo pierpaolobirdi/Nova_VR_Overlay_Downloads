@@ -1,0 +1,2 @@
+- **Version for the first pre-release** (the owner's decision): the same code as 0.4.1.
+- `RELEASE_TEXT.md` for 0.4.2 ("First Prerelease." / "Primera Prerelease.").
